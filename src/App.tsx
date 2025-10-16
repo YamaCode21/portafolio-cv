@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-      <LoadingScreen onFinish={() => setLoaded(true)} />
+      {!loaded ? <LoadingScreen onFinish={() => setLoaded(true)} />: <div/>}
     </>
   )
 }
