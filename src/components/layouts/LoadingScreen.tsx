@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import fotoPerfil from "../assets/perfil_portafolio.jpg";
-import "../assets/styles/background.css"
+import fotoPerfil from "../../assets/perfil_portafolio.jpg";
+import "../../assets/styles/background.css"
 
 interface LoadingScreenProps {
   onFinish?: () => void;
