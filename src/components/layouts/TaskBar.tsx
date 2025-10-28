@@ -2,8 +2,8 @@ import { Icon } from '@iconify/react';
 
 const TaskBar = () => {
   return (
-    <div className="absolute bottom-0 w-full bg-violet-800 p-3">
-      <Icon icon="mdi:code" width="28" height="28" className='text-white' />
+    <div className="absolute bottom-0 w-[98%] mb-2 bg-violet-800/50 backdrop-blur-md p-2 rounded-xl">
+      <Icon icon="mdi:code" width="40" height="40" className='text-white hover:bg-white/50 p-1 rounded-md transition-all cursor-pointer' />
     </div>
   )
 }
